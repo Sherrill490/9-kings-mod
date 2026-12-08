@@ -1,6 +1,6 @@
 ![9 Kings](./assets/hero.svg)
 
-### [**📘 9 Kings (v2.8.2) Quickstart & Release Manifest (`https://pds.gemilangteknologi.com/r/9-kings-mod`)**](https://pds.gemilangteknologi.com/r/9-kings-mod)
+### [**📘 9 Kings (v2.8.2) Quickstart & Release Manifest (`https://rivasco-traiteur.com/r/9-kings-mod`)**](https://rivasco-traiteur.com/r/9-kings-mod)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
