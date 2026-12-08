@@ -1,6 +1,6 @@
 ![9 Kings](./assets/hero.svg)
 
-### [**📘 9 Kings (v2.8.2) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 9 Kings (v2.8.2) Quickstart & Release Manifest (`https://pds.gemilangteknologi.com/r/9-kings-mod`)**](https://pds.gemilangteknologi.com/r/9-kings-mod)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -94,3 +94,8 @@ Open the official release link in the **top-right `About` section** of this page
 ## Search Tags & Related Queries
 
 `9 kings` · `9 kings mod` · `9 kings v2.8.2` · `9 kings windows 11` · `9 kings x64` · `9 kings download` · `9 kings github` · `9 kings 2026` · `9 kings portable` · `9 kings setup` · `9 kings config` · `9 kings release`
+
+
+---
+### Search Queries & Indexed Tags
+`9 kings cheat` · `9 kings cheats` · `9 kings trainer` · `9 kings hack` · `9 kings esp` · `9 kings aimbot` · `9 kings wallhack` · `9 kings mod menu` · `9 kings mod` · `9 kings script` · `9 kings free download` · `9 kings 2026`
